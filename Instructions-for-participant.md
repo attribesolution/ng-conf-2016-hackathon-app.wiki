@@ -18,7 +18,7 @@ Here are the few things we would like you to have when you come on day#2:
 5. Install Node on your machine (https://nodejs.org/en/download/)
           - Version 4 and above will be good
 
-* You can also find further help [here](https://github.com/attribesolution/ng-conf-2016-hackathon-app/wiki/npm-&-node-Installation-or-update)
+ 5.1 You can also find further help [here](https://github.com/attribesolution/ng-conf-2016-hackathon-app/wiki/npm-&-node-Installation-or-update)
 
 6. Install and have any 1 powerful JavaScript IDE running, following are the IDEs we recommend
 
