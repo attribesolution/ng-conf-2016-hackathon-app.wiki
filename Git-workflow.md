@@ -2,7 +2,7 @@
 
 ### 1) FORK THE REPO ###
 
-### 2) ADD remotes to pull from the chimchamp repo and push to heroku: ###
+### 2) ADD remotes to pull from and push to attribesolution's repo: ###
 
 <pre>
 git remote add upstream git@github.com:attribesolution/ng-conf-2016-hackathon-app.git
