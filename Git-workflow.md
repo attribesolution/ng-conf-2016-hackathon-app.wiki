@@ -22,7 +22,7 @@ upstream        git@github.com:attribesolution/ng-conf-2016-hackathon-app.git(pu
 
 1. `git checkout master`
 2. `git pull upstream master`
-3. `git push origin master # push changes chimpchamp changes to your fork`
+3. `git push origin master # push changes attribe changes to your fork`
 
 
 ===Hack hack hack ... 
