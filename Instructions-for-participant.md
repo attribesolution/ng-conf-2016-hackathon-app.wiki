@@ -1,13 +1,13 @@
 Here is an extract from the email that we sent earlier, 
 
-== What to bring? 
+## What to bring? 
 
 Ideally, you should bring your:
 
 1. Laptop with charger
 2. Cellphone
 
-Hackathon Attendees - Must Read
+## Hackathon Attendees - Must Read
 
 Here are the few things we would like you to have when you come on day#2:
 
@@ -26,10 +26,10 @@ Here are the few things we would like you to have when you come on day#2:
 
 Feel free to use any other IDE of your choice. These are just our recommendations.
 
-==What will we provide in terms of technical assistance? 
+## What will we provide in terms of technical assistance? 
 
-1-Free Internet with Wifi 
-2-A few instructors and leads leading the hackathon. (but common, its a hackathon, we will all build one good Angular 2 application together!)
-3-We will provide sockets for chargers to charge your laptops/ phone. (but we recommend you bring your laptops and phones charged when you come)
-4-Big projectors and screens
-5-Seating arrangement for you and your laptop
+1. Free Internet with Wifi 
+2. A few instructors and leads leading the hackathon. (but common, its a hackathon, we will all build one good Angular 2 application together!)
+3. We will provide sockets for chargers to charge your laptops/ phone. (but we recommend you bring your laptops and phones charged when you come)
+4. Big projectors and screens
+5. Seating arrangement for you and your laptop
