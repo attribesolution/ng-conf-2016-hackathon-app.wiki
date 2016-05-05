@@ -27,3 +27,9 @@ upstream        git@github.com:attribesolution/ng-conf-2016-hackathon-app.git(pu
 
 ===Hack hack hack ... 
 We'll let you when and how to merge with upstream. 
+
+### How to publish your work 
+ 1. git add -A
+ 2. git commit -m "landing page commit" 
+ 3. git push origin master 
+ 4. goto git hub and generate pull request. 
