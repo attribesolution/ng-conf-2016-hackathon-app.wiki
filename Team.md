@@ -15,3 +15,4 @@
 * Faraz Khan      : technofaraz@hotmail.com
 * Arsalan Ahmed : arsalanahmed707@gmail.com
 * ahsan siddiqui : ahsansiddiqui000@gmail.com
+* Khurram Khan Pakistan : muhammadkhurramkhan68@gmail.com
