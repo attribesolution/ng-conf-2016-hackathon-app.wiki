@@ -14,3 +14,4 @@
 * Mehroz Rana     : mehrozrana1@gmail.com
 * Faraz Khan      : technofaraz@hotmail.com
 * Arsalan Ahmed : arsalanahmed707@gmail.com
+* ahsan siddiqui : ahsansiddiqui000@gmail.com
