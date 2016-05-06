@@ -1,4 +1,6 @@
-github.com/panacloud/learn-typescript
+
+
+https://github.com/panacloud/learn-typescript
 
 https://github.com/panacloud/learn-angular2
 
