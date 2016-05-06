@@ -7,3 +7,4 @@
 * Muhammad Abdullah : abdullahshams55@gmail.com
 * Mohsin Siddiqui : mohsin_siddiqui@live.com
 * Kashif ul Mobin : kashif.mobin@gmail.com
+* Muhammad Nadir Siddiqui : m_nadir@msn.com
