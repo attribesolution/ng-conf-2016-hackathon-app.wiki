@@ -20,3 +20,4 @@ Aftab Ali  aftab.ali@avanzasolutions.com
 Moiz Iqbal moiz.iqbal@avanzasolutions.com
 Asad Shah asad.shah@avanzasolutions.com
 Aftab Ahmed aftab.ahmed@avanzasolutions.com
+*Zeeshan Ayaz : zeeshanayaz1@gmail.com
