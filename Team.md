@@ -1,6 +1,7 @@
 * Kashif Saeed : kashif@attribes.com
 * Mohsin Ali : mohsin@attribes.com
 * Syed M. Taha : s.m.taha10@gmail.com
+* Saad Abbasi : itssaadabbasi@gmail.com
 * Muhammad Hamza : muhammad.hamza.pi@gmail.com
 * Dayem Siddiqui: dayem.siddiqui@khi.iba.edu.pk , dayemsiddiqui@yahoo.com
 * Syed Shamikh Shabbir : spokzers@gmail.com
@@ -28,4 +29,3 @@ Aftab Ahmed aftab.ahmed@avanzasolutions.com
 Zain Mustafa *zainmustafait@gmail.com*
 *hammad tariq : hammadtariq65@gmail.com
 Syed Sabih Ur Rehman : sabih811@gmail.com
-* Saad Abbasi : itssaadabbasi@gmail.com
