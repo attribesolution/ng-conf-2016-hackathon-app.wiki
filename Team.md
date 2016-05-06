@@ -21,5 +21,5 @@ Moiz Iqbal moiz.iqbal@avanzasolutions.com
 Asad Shah asad.shah@avanzasolutions.com
 Aftab Ahmed aftab.ahmed@avanzasolutions.com
 *Zeeshan Ayaz : zeeshanayaz1@gmail.com
-*Sharjeel Ahmed : sharjeelahmedt49@gmail.com
+*Sharjeel Ahmed : sharjeelahmedt49@gmail.com*
 Zain Mustafa *zainmustafait@gmail.com*
