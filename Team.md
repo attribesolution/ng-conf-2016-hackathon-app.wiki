@@ -5,11 +5,11 @@
 * Dayem Siddiqui: dayem.siddiqui@khi.iba.edu.pk , dayemsiddiqui@yahoo.com
 * Ata Ur Rehman  : rehmanshahyan@gmail.com
 * Muhammad Abdullah : abdullahshams55@gmail.com
+* Muhammad Ali Mughal : mamughal007@gmail.com
 * Mohsin Siddiqui : mohsin_siddiqui@live.com
 * Kashif ul Mobin : kashif.mobin@gmail.com
 * Munir Hussain : munirhussain110@gmail.com
 * Mehmood Ali : mehmood.office@gmail.com
-*Muhammad Ali Mughal : mamughal007@gmail.com
 * Muhammad Nadir Siddiqui : m_nadir@msn.com
 * Mehroz Rana     : mehrozrana1@gmail.com
 * Faraz Khan      : technofaraz@hotmail.com
