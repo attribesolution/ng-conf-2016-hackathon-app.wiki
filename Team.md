@@ -3,7 +3,4 @@
 * Syed M. Taha : s.m.taha10@gmail.com
 * Muhammad Hamza : muhammad.hamza.pi@gmail.com
 * Dayem Siddiqui: dayem.siddiqui@khi.iba.edu.pk , dayemsiddiqui@yahoo.com
-* Munir Hussain : munirhussain110@gmail.com
-* Mehmood Ali : mehmood.office@gmail.com
-* Muhammad Zohaib Irshad : zohaib.irshad@gmail.com
-*Mohsin Siddiqui : mohsin_siddiqui@live.com
+* Ata Ur Rehman  : rehmanshahyan@gmail.com
