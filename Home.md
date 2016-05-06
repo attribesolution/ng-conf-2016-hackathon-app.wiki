@@ -6,4 +6,4 @@ We highly recommend to follow [git workflow](https://github.com/attribesolution/
 
 To set ssh key follow [this](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/)
 
-Find us on [slack](https://ng-pakistan.slack.com)
+Find us on [slack](https://ng-pakistan.slack.com) and [twitter](https://twitter.com/ng_pakistan)
