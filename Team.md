@@ -9,4 +9,3 @@
 * Kashif ul Mobin : kashif.mobin@gmail.com
 * Munir Hussain : munirhussain110@gmail.com
 * Mehmood Ali : mehmood.office@gmail.com
-* M. Ayaz Rao : ayazrao07@gmail.com
