@@ -15,6 +15,7 @@
 * Faraz Khan      : technofaraz@hotmail.com
 * Arsalan Ahmed : arsalanahmed707@gmail.com
 * ahsan siddiqui : ahsansiddiqui000@gmail.com
+* Asad Aziz :asadazizjs@gmail.com
 *Aftab Ali  aftab.ali@avanzasolutions.com
 *Moiz Iqbal moiz.iqbal@avanzasolutions.com
 *Asad Shah asad.shah@avanzasolutions.com
