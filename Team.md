@@ -8,6 +8,5 @@
 * Mohsin Siddiqui : mohsin_siddiqui@live.com
 * Kashif ul Mobin : kashif.mobin@gmail.com
 * Munir Hussain : munirhussain110@gmail.com
-* Mehmood Ali : mehmood.office@gmail.
-* ahsan siddiqui : ahsansiddiqui000@gmail.com
-* Muhammad Majid : majidmax_9@yahoo.com
+* Mehmood Ali : mehmood.office@gmail.com
+*Muhammad Ali Mughal : mamughal007@gmail.com
