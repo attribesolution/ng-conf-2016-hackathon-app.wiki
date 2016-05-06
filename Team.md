@@ -10,3 +10,4 @@
 * Munir Hussain : munirhussain110@gmail.com
 * Mehmood Ali : mehmood.office@gmail.
 * ahsan siddiqui : ahsansiddiqui000@gmail.com
+* Muhammad Majid : majidmax_9@yahoo.com
