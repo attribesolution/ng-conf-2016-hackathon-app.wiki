@@ -9,6 +9,7 @@
 * Mohsin Siddiqui : mohsin_siddiqui@live.com
 * Kashif ul Mobin : kashif.mobin@gmail.com
 * Munir Hussain : munirhussain110@gmail.com
+* Muhammad Majid : majidmax_9@yahoo.com
 * Mehmood Ali : mehmood.office@gmail.com
 * Muhammad Nadir Siddiqui : m_nadir@msn.com
 * Mehroz Rana     : mehrozrana1@gmail.com
