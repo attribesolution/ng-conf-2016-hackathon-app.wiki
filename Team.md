@@ -23,3 +23,4 @@ Aftab Ahmed aftab.ahmed@avanzasolutions.com
 *Zeeshan Ayaz : zeeshanayaz1@gmail.com
 *Sharjeel Ahmed : sharjeelahmedt49@gmail.com*
 Zain Mustafa *zainmustafait@gmail.com*
+*hammad tariq : hammadtariq65@gmail.com
