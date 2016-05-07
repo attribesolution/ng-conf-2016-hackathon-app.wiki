@@ -15,6 +15,7 @@
 * Muhammad Majid : majidmax_9@yahoo.com
 * Mehmood Ali : mehmood.office@gmail.com
 * Muhammad Nadir Siddiqui : m_nadir@msn.com
+* Junaid Ahmed : junaidahmed93@live.com
 * Mehroz Rana     : mehrozrana1@gmail.com
 * Faraz Khan      : technofaraz@hotmail.com
 * Arsalan Ahmed : arsalanahmed707@gmail.com
