@@ -1,4 +1,5 @@
 * Kashif Saeed : kashif@attribes.com
+* Mohammad Umair Khan : mohammad.umair.k@gmail.com
 * Mohsin Ali : mohsin@attribes.com
 * Syed M. Taha : s.m.taha10@gmail.com
 * Saad Abbasi : itssaadabbasi@gmail.com
