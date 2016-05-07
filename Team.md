@@ -21,12 +21,13 @@
 * Arsalan Ahmed : arsalanahmed707@gmail.com
 * ahsan siddiqui : ahsansiddiqui000@gmail.com
 * Asad Aziz :asadazizjs@gmail.com
+* Zain Mustafa : zainmustafait@gmail.com
 Aftab Ali  aftab.ali@avanzasolutions.com
 Moiz Iqbal moiz.iqbal@avanzasolutions.com
 Asad Shah asad.shah@avanzasolutions.com
 Aftab Ahmed aftab.ahmed@avanzasolutions.com
 *Zeeshan Ayaz : zeeshanayaz1@gmail.com
 *Sharjeel Ahmed : sharjeelahmedt49@gmail.com*
-Zain Mustafa *zainmustafait@gmail.com*
+
 *hammad tariq : hammadtariq65@gmail.com
 Syed Sabih Ur Rehman : sabih811@gmail.com
