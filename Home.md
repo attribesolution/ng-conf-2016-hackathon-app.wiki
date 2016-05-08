@@ -9,3 +9,6 @@ To set ssh key follow [this](https://help.github.com/articles/adding-a-new-ssh-k
 Find us on [slack](https://ng-pakistan.slack.com) and [twitter](https://twitter.com/ng_pakistan)
 
 Find Ahsan's [demo](https://github.com/AhsanAyaz/ng-conf-2016-hackathon-app)
+
+Useful tutorial regarding Angular2 building block in Typescript like class, interface, decorator, component etc etc.
+https://www.youtube.com/watch?v=XlqoPpLMdwY
