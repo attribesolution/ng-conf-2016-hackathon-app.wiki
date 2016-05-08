@@ -10,5 +10,3 @@ Find us on [slack](https://ng-pakistan.slack.com) and [twitter](https://twitter.
 
 Find Ahsan's [demo](https://github.com/AhsanAyaz/ng-conf-2016-hackathon-app)
 
-Useful tutorial regarding Angular2 building block in Typescript like class, interface, decorator, component etc etc.
-https://www.youtube.com/watch?v=XlqoPpLMdwY
