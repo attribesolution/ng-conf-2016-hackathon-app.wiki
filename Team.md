@@ -31,6 +31,6 @@
 * Sharjeel Ahmed : sharjeelahmedt49@gmail.com
 * hammad tariq : hammadtariq65@gmail.com
 * Syed Sabih Ur Rehman : sabih811@gmail.com
-* Muhammad Zohaib Irshad : zohaib.irshad@gmail.com
+* Muhammad Zohaib : zohaib.irshad@gmail.com
 * Ehsan Umar: ehsanumar1345@gmail.com
 * Syed Shuja Minhaj: syed_shuja88@hotmail.com
