@@ -34,3 +34,5 @@
 * Muhammad Zohaib : zohaib.irshad@gmail.com
 * Ehsan Umar: ehsanumar1345@gmail.com
 * Syed Shuja Minhaj: syed_shuja88@hotmail.com
+* Asad Khan: asad@attribes.com
+* Shahab Rauf: shahab@attribes.com
